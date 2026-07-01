@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Visão geral (Vagas)</title>
+
+    <title>AutoPark</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="../style/vagas.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <aside>
+
+        <div class="logo">
+
+            <img src="../img/logo.png">
+
+            <h2>AutoPark</h2>
+
+        </div>
+
+
+        <nav>
+
+            <a class="ativo">
+                <i class="fa-solid fa-table-columns"></i>
+                Visão Geral
+            </a>
+
+            <a href="./clientes.html">
+                <i class="fa-solid fa-users"></i>
+                Clientes
+            </a>
+
+            <a href="../pages/entradasEsaidas.html">
+                <i class="fa-solid fa-right-left"></i>
+                Entradas e saídas
+            </a>
+
+            <a href="./relatorios.html">
+                <i class="fa-solid fa-chart-column"></i>
+                Relatórios
+            </a>
+
+        </nav>
+
+        <div class="sair" id="sair">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Sair
+
+        </div>
+
+    </aside>
+
+    <main>
+
+        <header>
+
+            <h1>Visão do estacionamento (fictício)</h1>
+
+            <div class="usuario">
+
+                <i class="fa-solid fa-circle-user"></i>
+
+                Olá, Gerente
+
+            </div>
+
+        </header>
+
+        <section class="conteudo">
+
+            <div class="mapa">
+
+<div class="estacionamento">
+
+    <div class="linha">
+
+        <div class="vaga ocupada"></div>
+        <div class="vaga ocupada"></div>
+        <div class="vaga"></div>
+        <div class="vaga"></div>
+        <div class="vaga"></div>
+        <div class="vaga"></div>
+        <div class="vaga"></div>
+
+    </div>
+
+    <div class="rua">
+        →
+    </div>
+
+    <div class="rua">
+        ←
+    </div>
+
+    <div class="linha">
+
+        <div class="vaga pcd"></div>
+        <div class="vaga"></div>
+        <div class="vaga pcd"></div>
+        <div class="vaga"></div>
+        <div class="vaga pcd"></div>
+        <div class="vaga"></div>
+        <div class="vaga pcd"></div>
+
+    </div>
+
+</div>
+
+            </div>
+
+            <div class="painel">
+
+                <div class="card">
+
+                    <h3>Resumo Geral</h3>
+
+                    <div class="cards">
+
+                        <div class="box verde">
+
+                            <i class="fa-solid fa-car"></i>
+
+                            <h2>98</h2>
+
+                            <span>Vagas Livres</span>
+
+                        </div>
+
+                        <div class="box cinza">
+
+                            <i class="fa-solid fa-car-side"></i>
+
+                            <h2>02</h2>
+
+                            <span>Ocupadas</span>
+
+                        </div>
+
+                        <div class="box azul">
+
+                            <i class="fa-solid fa-wheelchair"></i>
+
+                            <h2>30</h2>
+
+                            <span>PCD Livres</span>
+
+                        </div>
+
+                        <div class="box amarelo">
+
+                            <i class="fa-solid fa-person"></i>
+
+                            <h2>20</h2>
+
+                            <span>Idosos Livres</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Informações adicionais</h3>
+
+                    <p>Total de vagas <strong>100</strong></p>
+
+                    <p>Taxa de ocupação <strong>02%</strong></p>
+
+                    <p>Veículos no estacionamento <strong>2</strong></p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Atalhos Rápidos</h3>
+
+                    <div class="atalhos">
+
+                        <a href="./entradasEsaidas.html">
+
+                            <i class="fa-solid fa-car"></i>
+
+                            Acessar/Editar Registros
+
+                        </a>
+
+                        <a href="./clientes.html">
+
+                            <i class="fa-solid fa-user-plus"></i>
+
+                            Cadastrar Cliente
+
+                        </a>
+
+                        <a href="./relatorios.html">
+
+                            <i class="fa-solid fa-clipboard"></i>
+
+                            Gerar Relatório
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script>
+    document.getElementById("sair").addEventListener("click", function () {
+        window.location.href = "../index.html";
+    });
+</script>
+
+</body>
+
+</html>

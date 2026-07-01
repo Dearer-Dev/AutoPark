@@ -1,0 +1,57 @@
+# AutoPark
+
+## Sobre o projeto
+
+O **AutoPark** é um projeto escolar desenvolvido para obtenção de menção na disciplina de **Computação em Nuvem para Web II**, da **ETEC Cidade Tiradentes**.
+
+Esta é a **primeira etapa** do projeto, correspondente ao trabalho de encerramento do bimestre. Caso haja continuidade da proposta ao longo do curso, novas funcionalidades poderão ser adicionadas em versões futuras.
+
+## Autores
+
+* André Marcos
+* Nicollas Henrique
+
+## Objetivo
+
+O objetivo do projeto é apresentar a interface de um sistema de gerenciamento de estacionamento, permitindo visualizar telas como:
+
+* Visão geral;
+* Cadastro de clientes;
+* Controle de entradas e saídas;
+* Relatórios.
+
+Nesta versão, o sistema é **estático**, contendo apenas o **front-end** desenvolvido com **HTML, CSS e JavaScript**, sem integração com banco de dados ou funcionalidades de back-end.
+
+## Acesso ao sistema
+
+Como esta versão é apenas uma demonstração de interface (front-end), **não existe autenticação real de usuários**.
+
+Para acessar o sistema, basta:
+
+* Informar qualquer endereço de e-mail que contenha um **"@"** e algum texto após ele (exemplo: `usuario@teste`);
+* Informar **qualquer senha**.
+
+Essas informações são utilizadas apenas para permitir a navegação entre as telas do projeto e **não são armazenadas, validadas ou enviadas para qualquer servidor**.
+
+## Tecnologias utilizadas
+
+* HTML5
+* CSS3
+* JavaScript
+* Font Awesome (ícones)
+
+## Observações
+
+Este projeto foi desenvolvido exclusivamente para fins acadêmicos e de avaliação escolar.
+
+Todas as imagens, ícones e demais recursos visuais utilizados pertencem aos seus respectivos autores e foram empregados **sem finalidade comercial**, exclusivamente para demonstração e composição visual do projeto.
+
+Os integrantes deste projeto **não obtiveram qualquer lucro** com sua utilização e **não possuem intenção de exploração comercial** do material utilizado.
+
+Caso algum detentor de direitos autorais deseje a remoção de qualquer imagem, ícone ou outro recurso utilizado neste projeto, poderá entrar em contato por meio do **e-mail disponibilizado no perfil do GitHub** em que este projeto foi publicado. A solicitação será analisada e, caso necessário, o conteúdo será removido o mais breve possível.
+
+## Status do projeto
+
+**Projeto em desenvolvimento** *(Primeira etapa – Front-end estático)*
+
+Versão correspondente ao trabalho de encerramento do bimestre da disciplina de **Computação em Nuvem para Web II** da **ETEC Cidade Tiradentes**.

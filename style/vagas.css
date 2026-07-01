@@ -1,0 +1,287 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+.container{
+display:flex;
+height:100vh;
+}
+
+aside{
+width:250px;
+background:#000;
+color:#fff;
+display:flex;
+flex-direction:column;
+}
+
+.logo{
+display:flex;
+align-items:center;
+padding:25px;
+gap:10px;
+}
+
+.logo img{
+width:35px;
+}
+
+.logo h2{
+font-style:italic;
+}
+
+nav{
+margin-top:20px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+nav a{
+background:#fff;
+color:#000;
+padding:14px;
+margin:0 15px;
+border-radius:6px;
+cursor:pointer;
+text-decoration:none;
+}
+
+nav a i{
+margin-right:10px;
+}
+
+.ativo{
+background:#FFD54F;
+}
+
+.sair{
+margin-top:auto;
+padding:25px;
+color:#FFD54F;
+cursor:pointer;
+}
+
+main{
+flex:1;
+background:#fff;
+}
+
+header{
+height:70px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 30px;
+}
+
+.usuario{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.conteudo{
+display:flex;
+padding:15px;
+gap:15px;
+}
+
+.mapa{
+flex:2;
+}
+
+.mapa img{
+width:100%;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.painel{
+width:330px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.card{
+border:1px solid #d6b36b;
+border-radius:8px;
+padding:12px;
+background:#fff;
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+}
+
+.box{
+height:100px;
+border-radius:8px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:#000;
+}
+
+.verde{
+background:#63e88e;
+}
+
+.azul{
+
+background:#6ba7ff;
+
+}
+
+.amarelo{
+
+background:#ffe062;
+
+}
+
+.cinza{
+
+background:#bdbdbd;
+
+}
+
+.box i{
+
+font-size:28px;
+
+margin-bottom:10px;
+
+}
+
+.card p{
+
+display:flex;
+
+justify-content:space-between;
+
+padding:8px 0;
+
+border-bottom:1px solid #eee;
+
+}
+
+.card p:last-child{
+
+border:none;
+
+}
+
+.atalhos{
+
+display:flex;
+
+justify-content:space-around;
+
+text-align:center;
+
+gap:15px;
+
+}
+
+.atalhos div{
+
+cursor:pointer;
+
+font-size:13px;
+
+}
+
+.atalhos i{
+
+display:block;
+
+font-size:28px;
+
+margin-bottom:10px;
+
+}
+
+.atalhos a{
+    text-decoration:none;
+    color:#000;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    font-size:13px;
+}
+
+.atalhos a:visited{
+    color:#000;
+}
+
+.atalhos a:hover{
+    color:#FFD54F;
+}
+
+.estacionamento{
+
+    background:#444;
+    padding:25px;
+    border-radius:20px;
+    width:1270px;
+    height: 700px;
+
+}
+
+.linha{
+
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:40px;
+
+}
+
+.vaga{
+
+    width:80px;
+    height:200px;
+    border:3px solid white;
+    border-top:none;
+    background:#63f656;
+}
+.rua{
+    height:80px;
+    background:#555;
+    margin:25px 0;
+    color:white;
+    font-size:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.ocupada{
+    background:#7f7e7e;
+}
+
+.pcd{
+    background:#1565c0;
+}
+
+.bloqueada{
+    background:repeating-linear-gradient(
+        45deg,
+        #777,
+        #777 8px,
+        #555 8px,
+        #555 16px
+    );
+
+}

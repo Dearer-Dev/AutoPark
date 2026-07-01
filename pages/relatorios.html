@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Relatórios</title>
+
+<link rel="stylesheet" href="../style/relatorios.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <aside>
+
+        <div class="logo">
+
+            <img src="../img/logo.png">
+
+            <h2>AutoPark</h2>
+
+        </div>
+
+        <a href=""></a>
+
+        <nav>
+
+            <a href="./vagas.html">
+                <i class="fa-solid fa-table-columns"></i>
+                Visão Geral
+            </a>
+
+            <a href="./clientes.html">
+                <i class="fa-solid fa-users"></i>
+                Clientes 
+            </a>
+
+            <a href="./entradasEsaidas.html">
+                <i class="fa-solid fa-right-left"></i>
+                Entradas e saídas
+            </a>
+
+            <a class="ativo">
+                <i class="fa-solid fa-chart-column"></i>
+                Relatório
+            </a>
+
+        </nav>
+
+        <div class="sair" id="sair">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Sair
+
+        </div>
+
+    </aside>
+
+<main>
+
+<header>
+
+<h1>Relatório Mensal (não funcional pois somente front-end.)</h1>
+
+<div>
+<i class="fa-solid fa-circle-user"></i>
+Olá, Gerente
+</div>
+
+</header>
+
+<div class="conteudo">
+    <div class="cards">
+
+    <div class="card">
+        <h3>Entradas no mês</h3>
+        <p>2</p>
+    </div>
+
+    <div class="card">
+        <h3>Saídas no mês</h3>
+        <p>-</p>
+    </div>
+
+    <div class="card">
+        <h3>Ocupação média</h3>
+        <p>2%</p>
+    </div>
+
+</div>
+
+<div class="relatorio">
+
+    <h2>Resumo Semanal</h2>
+
+    <table>
+
+        <tr>
+            <th>Semana</th>
+            <th>Entradas</th>
+            <th>Saídas</th>
+        </tr>
+
+        <tr>
+            <td>01 - 07</td>
+            <td>2</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+        </tr>
+
+    </table>
+
+</div>
+</div>
+
+<script>
+    document.getElementById("sair").addEventListener("click", function () {
+        window.location.href = "../index.html";
+    });
+</script>
+
+</body>
+</html>

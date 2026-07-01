@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Entradas e Saídas</title>
+
+<link rel="stylesheet" href="../style/entradasEsaidas.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <aside>
+
+        <div class="logo">
+
+            <img src="../img/logo.png">
+
+            <h2>AutoPark</h2>
+
+        </div>
+
+        <a href=""></a>
+
+        <nav>
+
+            <a href="./vagas.html">
+                <i class="fa-solid fa-table-columns"></i>
+                Visão Geral
+            </a>
+
+            <a href="./clientes.html">
+                <i class="fa-solid fa-users"></i>
+                Clientes 
+            </a>
+
+            <a class="ativo">
+                <i class="fa-solid fa-right-left"></i>
+                Entradas e saídas
+            </a>
+
+            <a href="./relatorios.html">
+                <i class="fa-solid fa-chart-column"></i>
+                Relatórios
+            </a>
+
+        </nav>
+
+        <div class="sair" id="sair">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Sair
+
+        </div>
+
+    </aside>
+
+<main>
+
+<header>
+
+<h1>Registro de entradas e saídas (não funcional pois somente front-end.)</h1>
+
+<div>
+<i class="fa-solid fa-circle-user"></i>
+Olá, Gerente
+</div>
+
+</header>
+
+<div class="conteudo">
+
+<section class="formulario">
+
+<h2>Registro de veículos</h2>
+
+<input type="text" placeholder="Placa">
+<input type="text" placeholder="CPF do cliente">
+
+<div class="linha">
+<input type="text" placeholder="Data e Hora">
+<input type="text" placeholder="Tipo">
+</div>
+
+
+<div class="botoes">
+
+<button class="salvar">Salvar</button>
+
+<button onclick="limpar()">Limpar</button>
+
+<button>Cancelar</button>
+
+</div>
+
+</section>
+
+<section class="tabela">
+
+<h2>Movimentações</h2>
+
+<table>
+
+<tr>
+<th>CPF do Cliente</th>
+<th>Data e Hora</th>
+<th>Placa</th>
+<th>Tipo</th>
+</tr>
+
+<tr>
+<td>123.456.789-00</td>
+<td>30/06 | 07:30</td>
+<td>1234567</td>
+<td>Entrada</td>
+</tr>
+
+<tr>
+<td>987.654.321-00</td>
+<td>30/06 | 14:30</td>
+<td>8910111</td>
+<td>Entrada</td>
+</tr>
+
+</table>
+
+</section>
+
+</div>
+
+</main>
+
+</div>
+
+<script>
+    document.getElementById("sair").addEventListener("click", function () {
+        window.location.href = "../index.html";
+    });
+</script>
+
+</body>
+</html>

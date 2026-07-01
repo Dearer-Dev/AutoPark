@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Clientes</title>
+
+<link rel="stylesheet" href="../style/clientes.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+
+    <aside>
+
+        <div class="logo">
+
+            <img src="../img/logo.png">
+
+            <h2>AutoPark</h2>
+
+        </div>
+
+        <a href=""></a>
+
+        <nav>
+
+            <a href="../pages/vagas.html">
+                <i class="fa-solid fa-table-columns"></i>
+                Visão Geral
+            </a>
+
+            <a class="ativo">
+                <i class="fa-solid fa-users"></i>
+                Clientes 
+            </a>
+
+            <a href="./entradasEsaidas.html">
+                <i class="fa-solid fa-right-left"></i>
+                Entradas e saídas
+            </a>
+
+            <a href="./relatorios.html">
+                <i class="fa-solid fa-chart-column"></i>
+                Relatórios
+            </a>
+
+        </nav>
+
+        <div class="sair" id="sair">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Sair
+
+        </div>
+
+    </aside>
+
+<main>
+
+<header>
+
+<h1>Clientes (não funcional, pois somente front-end.)</h1>
+
+<div>
+<i class="fa-solid fa-circle-user"></i>
+Olá, Gerente
+</div>
+
+</header>
+
+<div class="cards">
+
+<div class="card">
+<h3>Clientes cadastrados</h3>
+<h2>2</h2>
+</div>
+
+<div class="card">
+<h3>Veículos cadastrados</h3>
+<h2>2</h2>
+</div>
+
+</div>
+
+<div class="conteudo">
+
+<section class="formulario">
+
+<h2>Cadastrar Cliente</h2>
+
+<input type="text" placeholder="Nome">
+
+<div class="linha">
+<input type="text" placeholder="CPF">
+<input type="text" placeholder="Celular">
+</div>
+
+<input type="email" placeholder="E-mail">
+
+<input type="text" placeholder="Endereço">
+
+<div class="botoes">
+
+<button class="salvar">Salvar</button>
+
+<button onclick="limpar()">Limpar</button>
+
+<button>Cancelar</button>
+
+</div>
+
+</section>
+
+<section class="tabela">
+
+<h2>Clientes</h2>
+
+<table>
+
+<tr>
+<th>Nome</th>
+<th>CPF</th>
+<th>Telefone</th>
+</tr>
+
+<tr>
+<td>Henrique</td>
+<td>123.456.789-00</td>
+<td>(11)99999-9999</td>
+</tr>
+
+<tr>
+<td>Maria</td>
+<td>987.654.321-00</td>
+<td>(11)98888-8888</td>
+</tr>
+
+</table>
+
+</section>
+
+</div>
+
+</main>
+
+</div>
+
+<script>
+    document.getElementById("sair").addEventListener("click", function () {
+        window.location.href = "../index.html";
+    });
+</script>
+
+</body>
+</html>
